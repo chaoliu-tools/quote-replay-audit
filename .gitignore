@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env*
+*.log
+*.db
+*.sqlite*
+*.csv
+*.jsonl
+!examples/clean.jsonl
+!examples/delayed.jsonl
+private/
+local/
