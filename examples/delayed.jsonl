@@ -1,0 +1,14 @@
+{"at":0,"kind":"heartbeat"}
+{"at":0,"kind":"position","side":"long","qty":2}
+{"at":10,"kind":"quote","bid":130,"ask":132}
+{"at":15,"kind":"trigger","id":"alpha","level":130,"ttl_ms":500}
+{"at":210,"kind":"quote","bid":129,"ask":131}
+{"at":211,"kind":"review","id":"alpha"}
+{"at":212,"kind":"review","id":"alpha"}
+{"at":250,"kind":"trigger","id":"beta","level":129,"ttl_ms":200}
+{"at":300,"kind":"review","id":"beta"}
+{"at":5600,"kind":"heartbeat"}
+{"at":5610,"kind":"quote","bid":132,"ask":134}
+{"at":5620,"kind":"trigger","id":"gamma","level":130,"ttl_ms":200}
+{"at":5820,"kind":"review","id":"gamma"}
+{"at":5900,"kind":"end"}
